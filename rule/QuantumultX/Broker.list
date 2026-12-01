@@ -1,11 +1,11 @@
 # NAME: Broker
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
-# UPDATED: 2026-11-20
+# UPDATED: 2026-12-01
 # HOST-SUFFIX: 107
 # HOST: 22
-# IP-CIDR: 63
-# TOTAL: 192
+# IP-CIDR: 68
+# TOTAL: 197
 HOST-SUFFIX,9oju31.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,sgqt0j.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,shortconn.im.qcloud.com,Broker
@@ -198,3 +198,8 @@ IP-CIDR,43.132.106.6/32,Broker,no-resolve
 IP-CIDR,43.132.106.8/32,Broker,no-resolve
 IP-CIDR,43.132.138.67/32,Broker,no-resolve
 IP-CIDR,1.15.158.0/24,Broker,no-resolve
+IP-CIDR,119.29.29.90/32,Broker,no-resolve
+IP-CIDR,39.175.232.130/32,Broker,no-resolve
+IP-CIDR,39.173.115.143/32,Broker,no-resolve
+IP-CIDR,39.173.155.61/32,Broker,no-resolve
+IP-CIDR,183.246.206.38/32,Broker,no-resolve
