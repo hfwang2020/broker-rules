@@ -1,10 +1,10 @@
 # NAME: Broker
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
-# UPDATED: 2026-12-01
+# UPDATED: 2026-12-02
 # DOMAIN-SUFFIX: 107
-# DOMAIN: 22
-# IP-CIDR: 64
+# DOMAIN: 23
+# IP-CIDR: 63
 # TOTAL: 193
 payload:
   - DOMAIN-SUFFIX,9oju31.launches.appsflyersdk.com
@@ -127,6 +127,7 @@ payload:
   - DOMAIN,support.futunn.com
   - DOMAIN,download.futunn.com
   - DOMAIN,collect.us.moomoocrypto.com
+  - DOMAIN,configcentral.hszq6.com
   - DOMAIN,quote.longbridge.global
   - DOMAIN,trade.longportapp.com
   - DOMAIN,openapi.longbridge.com
@@ -199,4 +200,3 @@ payload:
   - IP-CIDR,43.132.106.8/32,no-resolve
   - IP-CIDR,43.132.138.67/32,no-resolve
   - IP-CIDR,1.15.158.0/24,no-resolve
-  - IP-CIDR,119.29.29.90/32,no-resolve

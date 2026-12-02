@@ -1,10 +1,10 @@
 # NAME: Broker
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
-# UPDATED: 2026-12-01
+# UPDATED: 2026-12-02
 # HOST-SUFFIX: 107
-# HOST: 22
-# IP-CIDR: 64
+# HOST: 23
+# IP-CIDR: 63
 # TOTAL: 193
 HOST-SUFFIX,9oju31.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,sgqt0j.launches.appsflyersdk.com,Broker
@@ -126,6 +126,7 @@ HOST,trade.futunn.com,Broker
 HOST,support.futunn.com,Broker
 HOST,download.futunn.com,Broker
 HOST,collect.us.moomoocrypto.com,Broker
+HOST,configcentral.hszq6.com,Broker
 HOST,quote.longbridge.global,Broker
 HOST,trade.longportapp.com,Broker
 HOST,openapi.longbridge.com,Broker
@@ -198,4 +199,3 @@ IP-CIDR,43.132.106.6/32,Broker,no-resolve
 IP-CIDR,43.132.106.8/32,Broker,no-resolve
 IP-CIDR,43.132.138.67/32,Broker,no-resolve
 IP-CIDR,1.15.158.0/24,Broker,no-resolve
-IP-CIDR,119.29.29.90/32,Broker,no-resolve
