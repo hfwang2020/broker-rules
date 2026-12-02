@@ -2,10 +2,10 @@
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
 # UPDATED: 2026-12-02
-# DOMAIN-SUFFIX: 107
+# DOMAIN-SUFFIX: 108
 # DOMAIN: 23
 # IP-CIDR: 63
-# TOTAL: 193
+# TOTAL: 194
 DOMAIN-SUFFIX,9oju31.launches.appsflyersdk.com
 DOMAIN-SUFFIX,sgqt0j.launches.appsflyersdk.com
 DOMAIN-SUFFIX,shortconn.im.qcloud.com
@@ -61,6 +61,7 @@ DOMAIN-SUFFIX,moomootrustee.com
 DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,vbkr.com
 DOMAIN-SUFFIX,hstbroker.com
+DOMAIN-SUFFIX,vcltrade.com
 DOMAIN-SUFFIX,interactivebrokers.com
 DOMAIN-SUFFIX,ibllc.com
 DOMAIN-SUFFIX,ibkr.com

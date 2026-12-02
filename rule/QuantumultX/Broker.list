@@ -2,10 +2,10 @@
 # AUTHOR: forecho
 # REPO: https://github.com/forecho/broker-rules
 # UPDATED: 2026-12-02
-# HOST-SUFFIX: 107
+# HOST-SUFFIX: 108
 # HOST: 23
 # IP-CIDR: 63
-# TOTAL: 193
+# TOTAL: 194
 HOST-SUFFIX,9oju31.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,sgqt0j.launches.appsflyersdk.com,Broker
 HOST-SUFFIX,shortconn.im.qcloud.com,Broker
@@ -61,6 +61,7 @@ HOST-SUFFIX,moomootrustee.com,Broker
 HOST-SUFFIX,hstong.com,Broker
 HOST-SUFFIX,vbkr.com,Broker
 HOST-SUFFIX,hstbroker.com,Broker
+HOST-SUFFIX,vcltrade.com,Broker
 HOST-SUFFIX,interactivebrokers.com,Broker
 HOST-SUFFIX,ibllc.com,Broker
 HOST-SUFFIX,ibkr.com,Broker
